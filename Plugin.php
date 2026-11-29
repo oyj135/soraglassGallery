@@ -9,7 +9,7 @@ require_once __DIR__ . '/bootstrap.php';
 /**
  * 光影画廊：相册管理与可扩展云存储上传
  * @package SoraglassGallery
- * @author Soraglass
+ * @author oyj135
  * @version 1.3.0
  * @since 1.3.0
  * @link https://typecho.org
